@@ -1,6 +1,6 @@
 # Lab 02: Segmentación con VLANs, Router-on-a-Stick y Gestión Centralizada (Syslog / NetFlow)
 
-Diseño e implementación de una topología jerárquica empresarial segmentada en múltiples dominios de broadcast con monitoreo centralizado de eventos en un servidor de gestión[cite: 59, 60, 61].
+Diseño e implementación de una topología jerárquica empresarial segmentada en múltiples dominios de broadcast con monitoreo centralizado de eventos en un servidor de gestión.
 
 ![Topología de Red](./topologia.png)
 
