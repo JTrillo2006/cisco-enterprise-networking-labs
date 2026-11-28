@@ -1,6 +1,6 @@
 # Lab 03: Traducción de Direcciones en Redes WAN (NAT Estático y Dinámico)
 
-Configuración de traducción de direcciones IPv4 privadas (RFC 1918) hacia un entorno WAN público mediante un router de borde Cisco 2811[cite: 96].
+Configuración de traducción de direcciones IPv4 privadas (RFC 1918) hacia un entorno WAN público mediante un router de borde Cisco 2811.
 
 ![Topología de Red](./topologia.png)
 
